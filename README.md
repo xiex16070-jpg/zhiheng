@@ -1,7 +1,7 @@
 # 知衡 · Agent 工作台
 
 **3.1.0 Beta** · 一款本地运行的中文研究与 Agent 工作台。知识库研究从引用回到原文，Agent 围绕项目处理任务，HanLogic 用中文规则核对推导。
-[![M8ven 源码评分](https://m8ven.ai/badge/mcp/xiex16070-jpg/zhiheng)](https://m8ven.ai/mcp/xiex16070-jpg/zhiheng?s=readme)
+[![M8ven 评分](https://m8ven.ai/badge/mcp/xiex16070-jpg-zhiheng-wscch7?v=0871cf392824ec187bff932a7218a4e7)](https://m8ven.ai/mcp/xiex16070-jpg-zhiheng-wscch7?s=readme)
 
 [界面宣传图与发布素材](docs/release-kit/README.md) · [功能手册与验证范围](docs/release-kit/features.md) · [社区扩展](docs/release-kit/community.md) · [贡献指南](CONTRIBUTING.md) · [署名与素材来源](docs/release-kit/credits.md) · [Apache-2.0 许可](LICENSE) · [安全策略](SECURITY.md)
 
